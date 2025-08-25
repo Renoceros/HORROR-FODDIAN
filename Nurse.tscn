@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://df1o3xhix2pbo"]
+
+[ext_resource type="PackedScene" uid="uid://bpc4uhwqeor3c" path="res://Nurse_from_silent_hil_0423034229_texture.fbx" id="1_8uhe3"]
+[ext_resource type="Script" uid="uid://cld4g0ce6vyfc" path="res://nurse.gd" id="2_8uhe3"]
+
+[node name="Nurse_from_silent_hil_0423034229_texture" instance=ExtResource("1_8uhe3")]
+script = ExtResource("2_8uhe3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1"]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." index="2"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="3"]

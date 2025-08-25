@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3 uid="uid://cy2l75yug74h1"]
+
+[ext_resource type="Script" uid="uid://5bnr7mr60ftc" path="res://canvas_layer.gd" id="1_gt22q"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+script = ExtResource("1_gt22q")
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(16.0357, 12.0968)
+color = Color(0.0636264, 0.0251118, 0.00274629, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer"]
+offset_left = 7.0
+offset_top = 110.0
+offset_right = 99.0
+offset_bottom = 150.0
+scale = Vector2(6.72987, 2.46962)
+text = "GAME OVER"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="FinalScoreLabel" type="Label" parent="CanvasLayer"]
+offset_left = 246.0
+offset_top = 235.0
+offset_right = 286.0
+offset_bottom = 258.0
+scale = Vector2(1.4, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartAgainButton" type="Button" parent="CanvasLayer"]
+offset_left = 222.0
+offset_top = 348.0
+offset_right = 324.0
+offset_bottom = 379.0
+scale = Vector2(1.875, 1.30769)
+text = "START OVER"

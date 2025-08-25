@@ -1,0 +1,110 @@
+[gd_scene load_steps=5 format=3 uid="uid://bwla8ksptt3gu"]
+
+[ext_resource type="Script" uid="uid://cw6cuk0n6fdr6" path="res://main_menu.gd" id="1_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://c68mv6yu8i3vf" path="res://the hospital’s.png" id="2_7vrkn"]
+[ext_resource type="AudioStream" uid="uid://b5k6ly4bahkob" path="res://Calming & Relaxing 60 Cycle Hum.mp3" id="3_jix8l"]
+[ext_resource type="AudioStream" uid="uid://blteosqgwk4t0" path="res://Ghost Footstep.mp3" id="4_glbon"]
+
+[node name="Main menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7vrkn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -23.5
+offset_top = -33.0
+offset_right = 23.5
+offset_bottom = 33.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TheHospital’s" type="Sprite2D" parent="VBoxContainer"]
+position = Vector2(21.5, 34)
+scale = Vector2(0.337151, 0.450387)
+texture = ExtResource("2_7vrkn")
+
+[node name="PlayButton" type="Button" parent="."]
+layout_mode = 2
+offset_left = 267.0
+offset_top = 184.0
+offset_right = 314.0
+offset_bottom = 215.0
+scale = Vector2(1.83049, 1.32923)
+text = "PLAY
+"
+
+[node name="ExitButton" type="Button" parent="."]
+layout_mode = 2
+offset_left = 268.0
+offset_top = 235.0
+offset_right = 315.0
+offset_bottom = 266.0
+scale = Vector2(1.83049, 1.32923)
+text = "EXIT
+"
+
+[node name="EasyButton" type="Button" parent="."]
+layout_mode = 2
+offset_left = 93.0
+offset_top = 327.0
+offset_right = 140.0
+offset_bottom = 358.0
+scale = Vector2(1.83049, 1.32923)
+text = "EASY"
+
+[node name="NormalButton" type="Button" parent="."]
+layout_mode = 2
+offset_left = 210.0
+offset_top = 327.0
+offset_right = 257.0
+offset_bottom = 358.0
+scale = Vector2(1.83049, 1.32923)
+text = "NORM
+"
+
+[node name="HardButton" type="Button" parent="."]
+layout_mode = 2
+offset_left = 331.0
+offset_top = 327.0
+offset_right = 378.0
+offset_bottom = 358.0
+scale = Vector2(1.83049, 1.32923)
+text = "HARD
+"
+
+[node name="ExpertButton" type="Button" parent="."]
+layout_mode = 2
+offset_left = 443.0
+offset_top = 327.0
+offset_right = 490.0
+offset_bottom = 358.0
+scale = Vector2(1.83049, 1.32923)
+text = "EXPERT
+"
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+scale = Vector2(1.00384, 0.994737)
+stream = ExtResource("3_jix8l")
+volume_db = -19.0
+autoplay = true
+parameters/looping = true
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_glbon")
+volume_db = -10.0
+autoplay = true
